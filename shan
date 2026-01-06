@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Search Box - Getform</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+    background: linear-gradient(135deg,#1e3c72,#2a5298);
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.search-box {
+    background:#fff;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 15px 35px rgba(0,0,0,0.3);
+    text-align:center;
+    width:320px;
+}
+
+.search-box img {
+    width:120px;
+    margin-bottom:20px;
+}
+
+.search-box input {
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+.search-box button {
+    width:100%;
+    padding:12px;
+    background:#2a5298;
+    color:white;
+    border:none;
+    border-radius:6px;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.search-box button:hover {
+    background:#1e3c72;
+}
+</style>
+</head>
+
+<body>
+
+<div class="search-box">
+    <!-- Replace logo.png with your own logo file -->
+    <img src="logo.png" alt="My Logo">
+
+    <form action="https://getform.io/f/aejvemob" method="POST">
+        <input type="text" name="search_query" placeholder="Enter your search" required>
+        <button type="submit">Search</button>
+    </form>
+</div>
+
+</body>
+</html>
